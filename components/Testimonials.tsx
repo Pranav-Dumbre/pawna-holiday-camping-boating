@@ -4,19 +4,19 @@ import { Star, Shield, Users, Clock } from 'lucide-react';
 const reviews = [
   {
     name: "Pranav Dumbre",
-    image: "public/images/Profiles/Pranav.jpg",
+    image: "/images/Profiles/Pranav.jpg",
     rating: 5,
     text: "Amazing experience! The lakeside view was breathtaking and the staff was very helpful. Perfect weekend getaway with family."
   },
   {
     name: "Prathmesh Margale",
-    image: "public/images/Profiles/Prath.jpeg",
+    image: "/images/Profiles/Prath.jpeg",
     rating: 5,
     text: "Our stay at the camping site was really enjoyable. Its a great place to unwind with friends or family.Overall, a peaceful weekend getaway."
   },
   {
     name: "Atharv Varghade",
-    image: "public/images/Profiles/Atharv.jpeg",
+    image: "/images/Profiles/Atharv.jpeg",
     rating: 5,
     text: "Great camping experience! The location was peaceful and all basic facilities were well maintained and the ambience felt relaxing. The food was tasty, the tents were comfortable. "
   }

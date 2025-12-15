@@ -1,9 +1,9 @@
 import React from 'react';
 
 const images = [
-  "public/images/1f.jpeg","public/images/2f.jpeg","public/images/3f.jpeg",
-  "public/images/4f.jpeg","public/images/5f.jpeg","public/images/6f.jpeg",
-  "public/images/7f.jpeg","public/images/8f.jpeg","public/images/9f.jpeg",
+  "/images/1f.jpeg","/images/2f.jpeg","/images/3f.jpeg",
+  "/images/4f.jpeg","/images/5f.jpeg","/images/6f.jpeg",
+  "/images/7f.jpeg","/images/8f.jpeg","/images/9f.jpeg",
 
 ];
 
